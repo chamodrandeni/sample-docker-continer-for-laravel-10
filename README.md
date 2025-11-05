@@ -25,7 +25,7 @@ This repository provides a ready-to-use Docker container setup for developing La
 
 1. **Clone the repository:**
 	```bash
-	git clone https://github.com/your-username/sample-docker-continer-for-laravel-10.git
+	git clone https://github.com/chamodrandeni/sample-docker-continer-for-laravel-10.git
 	cd sample-docker-continer-for-laravel-10/docker-for-Laravel
 	```
 
